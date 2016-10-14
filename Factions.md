@@ -96,6 +96,9 @@
  * goodEvilLevel = 2;  // 1 is pure Good, 3 is pure evil
  * lawfulChaoticLevel = 3  // 1 is pure lawful, 3 is pure chaotic
  * womenAllowed = true
+
+
+
 Mega Low Don
 
 The Eternal Sand
@@ -103,5 +106,7 @@ Wreckingswords
 Felguard
 Steelfield
 Cobalt
+The Great Throne
+The Broken Throne
 
 ![http://vignette2.wikia.nocookie.net/epicrapbattlesofhistory/images/4/47/True-neutral-chaotic-neutral-i2.png](http://vignette2.wikia.nocookie.net/epicrapbattlesofhistory/images/4/47/True-neutral-chaotic-neutral-i2.png)
