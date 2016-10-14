@@ -1,10 +1,12 @@
 ## Settlements
 * set_buildings = 1 to 10
+* bool settlementKeep;
+* if setbuildings >= 9 then settlementKeep = true
 * set_food_min = (clan_pop/1.5)+2
 
 
 ## Clan Math
-* clan_pop  = set_buildings x random(1 to 5)
+* clan_pop = set_buildings x random(1 to 5)
 * Each instance of pop is assigned a clan_member_id
 * `if clan_member_id == 0, then clan_skill_bonus = 30 else`
 * `clan_skill_bonus = cos(clan_member_id)*(1+2/clan_member_id)+(1+(1.25*clan_member_id))`
