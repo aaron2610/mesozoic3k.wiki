@@ -1,7 +1,9 @@
-* The Brotherhood
+* The Brotherhood 
+** The Mourning Throne
 * Dawn of Truth
 * The Temple Order
 * The Mountain Guardians
+
 * The Serpent Legion
 * The Legion of Valor
 * The Soldiers of Spring
