@@ -36,11 +36,13 @@
 
 `else `
 
-* string charNickName
-* string charFrom
+public string charNickName
+public string charFrom
 * Display Name: charName + " of " + charFrom;
-* float charStr = 50 + clan_skill_bonus
+public float charStr = 50 + clan_skill_bonus
 * float charStamina = 20 + clan_skill_bonus
+* float charFootSpeed = Random.range(.9, 1.2)
+* float charTotalDMG = (charStr / 10 ) + weaponDMG
 
 
 https://graphsketch.com/sin(x)
