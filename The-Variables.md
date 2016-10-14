@@ -14,6 +14,12 @@
 * int clan_pop
 * int clan_member_id
 * string clan_job
+* float distFromClan = distance from settlementA to settlementB
+* string clanBelief
+* clanDiplomacy = (first check to see if the other has an opinion) THEN
+* clanDipScore = sin(distFromClan*4)/(distFromClan/2)*5
+* ` if clanBelief == other.clanBelief  them clanDipScore + 2
+
 
 ## Character Variables
 
